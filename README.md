@@ -372,7 +372,10 @@ This project is open source and available for educational purposes.
 
 For issues or questions, please open an issue in the repository or contact the development team.
 
-#   d e m o - h o t e l  
- #   d e m o - h o t e l  
- #   d e m o - h o t e l  
+#   d e m o - h o t e l 
+ 
+ #   d e m o - h o t e l 
+ 
+ #   d e m o - h o t e l 
+ 
  
